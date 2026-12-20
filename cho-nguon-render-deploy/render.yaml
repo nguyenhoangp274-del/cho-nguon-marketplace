@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: cho-nguon-marketplace
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: cho-nguon-data
+      mountPath: /var/data
+      sizeGB: 1

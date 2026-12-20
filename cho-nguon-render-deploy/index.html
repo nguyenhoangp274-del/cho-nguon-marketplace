@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chợ Nguồn — Mua sắm & Kết nối nhà cung cấp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap top-inner"><span>Chợ Nguồn · Nền tảng mua sắm và kết nối nhà cung cấp</span><span>Trung tâm trợ giúp&nbsp; | &nbsp;Bán hàng cùng chúng tôi</span></div></div>
+  <header class="header">
+    <div class="wrap header-main">
+      <a class="brand" href="#"><span class="brand-mark">CN</span><span><b>CHỢ NGUỒN</b><small>MARKETPLACE</small></span></a>
+      <form id="searchForm" class="search"><input id="searchInput" placeholder="Tìm sản phẩm, nhà cung cấp..." autocomplete="off"><select id="searchCategory"><option value="">Tất cả danh mục</option></select><button>Tìm kiếm</button></form>
+      <div class="header-actions"><button class="plain" id="accountBtn">Tài khoản</button><button class="cart-button" id="cartBtn">🛒 Giỏ hàng <b id="cartCount">0</b></button></div>
+    </div>
+    <nav class="nav"><div class="wrap nav-inner"><a href="#categories">Danh mục sản phẩm</a><a href="#products">Sản phẩm nổi bật</a><a href="#suppliers">Nhà cung cấp</a><a href="#how">Hướng dẫn mua hàng</a><button id="designerOpen" class="admin-link">Thiết kế website ↗</button><button id="adminOpen" class="admin-link">Quản trị viên ↗</button></div></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">KẾT NỐI NGUỒN HÀNG · MỞ RỘNG KINH DOANH</span><h1>Tìm đúng nguồn hàng.<br><em>Mua sắm thông minh.</em></h1><p>Khám phá hàng nghìn sản phẩm từ nhiều ngành hàng, so sánh lựa chọn và quản lý đơn mua dễ dàng.</p><div class="hero-buttons"><a class="primary-btn" href="#products">Khám phá sản phẩm</a><a class="outline-btn" href="#suppliers">Tìm nhà cung cấp</a></div><div class="hero-stats"><span><b>1.200+</b><small>Sản phẩm mẫu</small></span><span><b>350+</b><small>Nhà cung cấp</small></span><span><b>24/7</b><small>Hỗ trợ trực tuyến</small></span></div></div>
+      <div class="hero-art"><div class="art-orbit"></div><div class="art-card card-a"><span>🎧</span><b>Thiết bị điện tử</b><small>Xu hướng mới</small></div><div class="art-card card-b"><span>🪑</span><b>Nội thất hiện đại</b><small>Thiết kế tinh gọn</small></div><div class="art-card card-c"><span>📦</span><b>Nguồn hàng đa dạng</b><small>Dễ dàng lựa chọn</small></div><div class="art-center">CN</div></div>
+    </section>
+    <section class="trust-strip"><div>✓ Nhiều ngành hàng</div><div>✓ Thông tin sản phẩm rõ ràng</div><div>✓ Quản lý đơn hàng tiện lợi</div><div>✓ Hỗ trợ người mua</div></section>
+
+    <section id="categories" class="section"><div class="section-heading"><div><span class="eyebrow">KHÁM PHÁ</span><h2>Mua sắm theo danh mục</h2></div><a href="#products">Xem tất cả →</a></div><div id="categoryGrid" class="category-grid"></div></section>
+    <section id="products" class="section"><div class="section-heading"><div><span class="eyebrow">ĐƯỢC QUAN TÂM</span><h2>Sản phẩm nổi bật</h2><p class="muted">Một số lựa chọn phổ biến trên Chợ Nguồn</p></div><select id="sortSelect" class="sort"><option value="featured">Sắp xếp: Nổi bật</option><option value="price-asc">Giá: Thấp đến cao</option><option value="price-desc">Giá: Cao đến thấp</option><option value="name">Tên sản phẩm</option></select></div><div id="productGrid" class="product-grid"></div><div id="emptyProducts" class="empty hidden">Không tìm thấy sản phẩm phù hợp.</div></section>
+    <section id="suppliers" class="supplier-band"><div><span class="eyebrow">DÀNH CHO DOANH NGHIỆP</span><h2>Bạn đang tìm nguồn hàng?</h2><p>Khám phá sản phẩm, xem thông tin nhà cung cấp và gửi yêu cầu mua hàng ngay trên một nền tảng.</p></div><a href="#products" class="primary-btn">Bắt đầu tìm kiếm</a></section>
+    <section id="how" class="section"><div class="section-heading"><div><span class="eyebrow">ĐƠN GIẢN & DỄ DÙNG</span><h2>Mua hàng trong 3 bước</h2></div></div><div class="steps"><article><span>01</span><h3>Tìm sản phẩm</h3><p>Dùng thanh tìm kiếm hoặc chọn danh mục để khám phá sản phẩm.</p></article><article><span>02</span><h3>Thêm vào giỏ</h3><p>Xem thông tin, chọn số lượng và thêm sản phẩm vào giỏ hàng.</p></article><article><span>03</span><h3>Đặt hàng</h3><p>Điền thông tin nhận hàng và theo dõi đơn trong tài khoản.</p></article></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div class="brand"><span class="brand-mark">CN</span><span><b>CHỢ NGUỒN</b><small>MARKETPLACE</small></span></div><p>Nền tảng mua sắm mẫu lấy cảm hứng từ mô hình thương mại điện tử B2B.</p><small>© 2026 Chợ Nguồn. Đây là bản demo độc lập, không liên kết với Alibaba.</small></div></footer>
+
+  <div id="toast" class="toast"></div>
+  <div id="modalRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>
